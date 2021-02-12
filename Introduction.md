@@ -1,0 +1,18 @@
+# Yisy AI Framework
+
+### Introduction
+Yisy AI Framework is an AI Framework which helps us to create a artifical neural network in a few rows of code just like Keras. Since I am new to machine learning, this is actually a project that helps me understand the structure of other AI Frameworks like TensorFlow or Keras, and I cannot even guarantee correct mathmatical formulars or syntax, so any trouble-shootings or advice are appreciated. 
+
+### Example
+The code below shows bascially how everything works like. 
+```julia
+model = Sequential()
+
+model.add_layer(model, Conv2D(input_filter=1, filter=16, input_size=784, input2D_size=(28,28), kernel_size=(3,3), activation_function=ReLU))
+model.add_layer(model, Conv2D(input_filter=16, filter=32, input_size=def, input2D_size=(26,26), kernel_size=(3,3), activation_function=ReLU))
+model.add_layer(model, MaxPooling2D(input_filter=32, input_size=def, input2D_size=(24,24), kernel_size=(2,2), activation_function=None))
+model.add_layer(model, Dense(input_size=def, layer_size=128, activation_function=ReLU))
+model.add_layer(model, Dense(input_size=def, layer_size=10, activation_function=Softmax_CEL))
+
+Minibatch_GD.fit(sequential=model, input_data=flatten(train_x, 3), output_data=One_Hot(train_y, 10, dict), loss_function=Cross_Entropy_Loss, monitor=Classification, epochs=50, batch=128)
+```
