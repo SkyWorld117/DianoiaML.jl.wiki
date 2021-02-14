@@ -1,0 +1,33 @@
+### Functionality
+`Sequential` is a type of networks and it is very similar to the `Sequential` in Keras. It can be added with multiple layers and trained with an optimizer. Its variable type is a mutable constructor. 
+
+### Usage
+To create a new sequential model, a variable has to be initialized: 
+```julia
+Sequential()
+```
+
+`Squential` uses its property `add_layer` to add layer. 
+```julia
+Sequential.add_layer(model::Sequential, layer::Any)
+```
+`model`: self reference
+
+`layer`: a type of layer with parameters to initialize
+
+If the model is used for prediction but not training, it requires to be initialized with an extra function before activated. 
+```julia
+Sequential.initializer(model::Sequential, mini_batch::Int64)
+```
+`model`: self reference
+
+`mini_batch`: the batch size of input data 
+
+```julia
+Sequential.activator(model::Sequential, data::Array{Float32})
+```
+`model`: self reference
+
+`data`: input data
+
+`return`: output data
