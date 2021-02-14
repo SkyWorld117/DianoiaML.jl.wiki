@@ -1,3 +1,8 @@
+### Foreword
+Yisy AI Framework is an AI Framework which helps us to create a artifical neural network in a few rows of code just like Keras. Since I am new to machine learning and Julia, this is actually a project that helps me understand the structure of other AI Frameworks like TensorFlow or Keras, and I cannot even guarantee correct mathmatical formulars or syntax, so any trouble-shootings or advice are appreciated.
+
+The whole framework uses `Float32` in order to avoid consuming too much RAM. 
+
 ### Installation
 The framework has to be built from source for now. After downloading the source code, you can use the Julia function `include` to load the file `YisyAIFramework.jl` and load the module by using `using .YisyAIFramework`. 
 
