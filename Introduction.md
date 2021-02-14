@@ -3,6 +3,12 @@ Yisy AI Framework is an AI Framework which helps us to create a artifical neural
 
 The framework uses `Float32` to handle data in order to avoid consuming too much RAM. 
 
+Since the multithreading of `BLAS` performs not well, it is **strongly recommended** to set it as a single thread before training for a better performence. 
+```julia
+using LinearAlgebra
+BLAS.set_num_threads(1)
+``` 
+
 ### Installation
 The framework has to be built from source for now. After downloading the source code, you can use the Julia function `include` to load the file `YisyAIFramework.jl` and load the module by using `using .YisyAIFramework`. 
 
