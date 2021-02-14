@@ -6,7 +6,7 @@ To create a new sequential model, a variable has to be initialized:
 ```julia
 Sequential()
 ```
-
+---
 `Squential` uses its property `add_layer` to add layer. 
 ```julia
 Sequential.add_layer(model::Sequential, layer::Any)
@@ -15,6 +15,7 @@ Sequential.add_layer(model::Sequential, layer::Any)
 
 `layer`: a type of layer with parameters to initialize
 
+---
 If the model is used for prediction but not training, it requires to be initialized with an extra function before activated. 
 ```julia
 Sequential.initializer(model::Sequential, mini_batch::Int64)
@@ -31,3 +32,19 @@ Sequential.activator(model::Sequential, data::Array{Float32})
 `data`: input data
 
 `return`: output data
+
+---
+`Sequential` model can be saved and loaded by using the tools `save_Sequential` and `load_Sequential`. 
+```julia
+save_Sequential(model::Sequential, path::String)
+```
+`model`: target sequential model`
+
+`path`: path
+
+```julia
+load_Sequential(path::String)
+```
+`path`: path of the target model
+
+`return`: target model
