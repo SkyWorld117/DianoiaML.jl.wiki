@@ -1,5 +1,5 @@
 ### Installation
-The framework has to be built from source for now. After downloading the source code, you can use the Julia function `include` to load the file `Yisy_AI_Framework.jl` and load the module by using `using .Yisy_AI_Framework`. 
+The framework has to be built from source for now. After downloading the source code, you can use the Julia function `include` to load the file `YisyAIFramework.jl` and load the module by using `using .YisyAIFramework`. 
 
 ### Example
 The code below shows bascially how everything works like. 
