@@ -1,1 +1,1 @@
-Star the repo if you like it! :)
+Star the repo if you like it! (❁´◡`❁)
