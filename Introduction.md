@@ -12,7 +12,7 @@ BLAS.set_num_threads(1)
 ### Installation
 The framework has to be built from source for now. After downloading the source code, you can use the Julia function `include` to load the file `YisyAIFramework.jl` and load the module by using `using .YisyAIFramework`. 
 
-This package is dependent on [HDF5](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization](https://github.com/chriselrod/LoopVectorization.jl), please make sure that these two packages are installed properly. 
+This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization.jl](https://github.com/chriselrod/LoopVectorization.jl), please make sure that these two packages are installed properly. 
 
 ### Example
 The code below shows bascially how everything works like. 
