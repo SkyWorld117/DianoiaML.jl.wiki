@@ -2,7 +2,7 @@
 Layers are the main components of the network `Sequential` and they are all mutable constructors. Up to now, the framework supports `Conv2D`, `MaxPooling2D` and `Dense`. 
 
 ### Conv2D
-`Conv2D` is a layer that executes 2-dimensional convolution. 
+`Conv2D` is a layer that executes 2-dimensional convolution without padding. 
 ```julia
 Conv2D(;input_filter::Int64, filter::Int64, input_size::Int64, input2D_size::Tuple{Int64, Int64}, kernel_size::Tuple{Int64, Int64}, step_x::Int64=1, step_y::Int64=1, activation_function::Module, randomization::Bool=true)
 ```
