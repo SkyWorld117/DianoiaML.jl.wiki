@@ -6,7 +6,7 @@ The framework has to be built from source for now. After downloading the source 
 
 This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization.jl](https://github.com/chriselrod/LoopVectorization.jl), please make sure that these two packages are installed properly. 
 
-The framework uses `Float32` to handle data in order to avoid consuming too much RAM. 
+The framework uses `Float32` to handle data in order to avoid consuming too much RAM. Up to now, Julia still has an issue with its RAM management on Windows and that makes the framework much slower. For a better performence, please use macOS, Linux or [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10). 
 
 Since the multithreading of `BLAS` performs not well, it is **strongly recommended** to set it as a single thread before training for a better performence. 
 ```julia
@@ -15,8 +15,6 @@ BLAS.set_num_threads(1)
 ``` 
 
 However, it is still recommended to execute the whole program with multithreading via `julia -t` with the number of all your CPU threads. 
-
-Up to now, Julia still has an issue with its RAM management on Windows and that makes the framework much slower. For a better performence, please use macOS, Linux or [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10). 
 
 ### Example
 The code below shows bascially how everything works like. 
