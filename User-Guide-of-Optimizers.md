@@ -59,7 +59,7 @@ Adam.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float3
 
 `monitor`: a monitor
 
-`α`: learning rate, default `0.01`
+`α`: learning rate, default `0.001`
 
 `epochs`: number of training epochs, default `20`
 
@@ -87,7 +87,7 @@ AdaBelief.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{F
 
 `monitor`: a monitor
 
-`α`: learning rate, default `0.01`
+`α`: learning rate, default `0.001`
 
 `epochs`: number of training epochs, default `20`
 
