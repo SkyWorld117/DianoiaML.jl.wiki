@@ -16,7 +16,7 @@ One_Hot(input::Array{Int64}, depth::Int64, dict::Dict; on_value::Float32=1.0f0, 
 
 `depth`: the total number of all possible outputs
 
-`dict`: a dictionary that describes which index it should be. 
+`dict`: a dictionary that describes which index `input` should be. 
 
 `on_value`: the value for activated sign, default `1.0f0`
 
