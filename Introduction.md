@@ -2,7 +2,15 @@
 Yisy AI Framework is an AI Framework which helps us to create a artifical neural network in a few rows of code just like Keras. Since I am new to machine learning and Julia, this is actually a project that helps me understand the structure of other AI Frameworks like TensorFlow or Keras, and I cannot even guarantee correct mathmatical formulars or syntax, so any trouble-shootings or advice are appreciated.
 
 ### Installation and environment settings
-The framework has to be built from source for now. After downloading the source code, you can use the Julia function `include` to load the file `YisyAIFramework.jl` and load the module by using `using .YisyAIFramework`. 
+The package is now registered in [General](https://github.com/JuliaRegistries/General). To install the package, simply type the following code in either REPL or a `.jl` file then execute it: 
+```julia
+using Pkg
+Pkg.add("YisyAIFramework")
+```
+You can also press `]` in REPL to activate `Pkg` directly and install the package with the following command:
+```julia
+add "YisyAIFramework"
+```
 
 This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization.jl](https://github.com/chriselrod/LoopVectorization.jl), please make sure that these two packages are installed properly. 
 
