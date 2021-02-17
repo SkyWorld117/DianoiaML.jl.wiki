@@ -38,7 +38,7 @@ Sequential.activator(model::Sequential, data::Array{Float32})
 ```julia
 save_Sequential(model::Sequential, path::String)
 ```
-`model`: target sequential model`
+`model`: target sequential model
 
 `path`: path
 
