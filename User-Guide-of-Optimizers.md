@@ -4,9 +4,9 @@ The optimizers update the weights and biases of the layers and they are also mod
 ### SGD
 `SGD` is Stochastic Gradient Descent. 
 ```julia
-SGD.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.01, epochs::Int64=20, batch::Real=32)
+SGD.fit(;model::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.01, epochs::Int64=20, batch::Real=32)
 ```
-`sequential`: any sequential models
+`model`: any sequential models
 
 `input_data`: a 2-dimensional input data in a shape of `(,batch_size)`
 
@@ -25,9 +25,9 @@ SGD.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float32
 ### Minibatch_GD
 `Minibatch_GD` is Minibatch Gradient Descent. 
 ```julia
-Minibatch_GD.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.01, epochs::Int64=20, batch::Real=32, mini_batch::Int64=5)
+Minibatch_GD.fit(;model::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.01, epochs::Int64=20, batch::Real=32, mini_batch::Int64=5)
 ```
-`sequential`: any sequential models
+`model`: any sequential models
 
 `input_data`: a 2-dimensional input data in a shape of `(,batch_size)`
 
@@ -47,9 +47,9 @@ Minibatch_GD.fit(;sequential::Any, input_data::Array{Float32}, output_data::Arra
 
 ### Adam
 ```julia
-Adam.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.001, epochs::Int64=20, batch::Real=32, β₁::Float64=0.9, β₂::Float64=0.999, ϵ::Float64=1e-8)
+Adam.fit(;model::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.001, epochs::Int64=20, batch::Real=32, β₁::Float64=0.9, β₂::Float64=0.999, ϵ::Float64=1e-8)
 ```
-`sequential`: any sequential models
+`model`: any sequential models
 
 `input_data`: a 2-dimensional input data in a shape of `(,batch_size)`
 
@@ -75,9 +75,9 @@ Adam.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float3
 
 ### AdaBelief
 ```julia
-AdaBelief.fit(;sequential::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.001, epochs::Int64=20, batch::Real=32, β₁::Float64=0.9, β₂::Float64=0.999, ϵ::Float64=1e-8)
+AdaBelief.fit(;model::Any, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.001, epochs::Int64=20, batch::Real=32, β₁::Float64=0.9, β₂::Float64=0.999, ϵ::Float64=1e-8)
 ```
-`sequential`: any sequential models
+`model`: any sequential models
 
 `input_data`: a 2-dimensional input data in a shape of `(,batch_size)`
 
