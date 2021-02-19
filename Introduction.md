@@ -27,6 +27,12 @@ However, it is still recommended to execute the whole program with multithreadin
 ### Example
 The code below shows bascially how everything works like. 
 ```julia
+using MLDatasets, LinearAlgebra, YisyAIFramework
+BLAS.set_num_threads(1)
+
+train_x, train_y = MNIST.traindata()
+dict = Dict{Int64, Int64}(1=>1, 2=>2, 3=>3, 4=>4, 5=>5, 6=>6, 7=>7, 8=>8, 9=>9, 0=>10)
+
 model = Sequential()
 
 model.add_layer(model, Conv2D(input_filter=1, filter=16, input_size=784, input2D_size=(28,28), kernel_size=(3,3), activation_function=ReLU))
