@@ -18,14 +18,14 @@ Sequential.add_layer(model::Sequential, layer::Any)
 ---
 If the model is used for prediction but not training, it requires to be initialized with an extra function before activated. 
 ```julia
-Sequential.initializer(model::Sequential, mini_batch::Int64)
+Sequential.initialize(model::Sequential, mini_batch::Int64)
 ```
 `model`: self reference
 
 `mini_batch`: the batch size of input data 
 
 ```julia
-Sequential.activator(model::Sequential, data::Array{Float32})
+Sequential.activate(model::Sequential, data::Array{Float32})
 ```
 `model`: self reference
 
