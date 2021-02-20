@@ -2,6 +2,8 @@
 
 [User Guide of Sequential](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Sequential)
 
+[User Guide of GAN](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-GAN)
+
 [User Guide of Layers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Layers)
 
 [User Guide of Activation Functions](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Activation-Functions)
