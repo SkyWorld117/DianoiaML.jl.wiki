@@ -14,7 +14,7 @@ add "YisyAIFramework"
 
 This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization.jl](https://github.com/chriselrod/LoopVectorization.jl), please make sure that these two packages are installed properly. 
 
-The framework uses `Float32` to handle data in order to avoid consuming too much RAM. Up to now, Julia still has an issue with its RAM management on Windows and that makes the framework much slower. For a better performence, please use macOS, Linux or [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10). 
+The framework uses `Float32` to handle data in order to avoid consuming too much RAM. Up to now, Julia still has an issue with its RAM management on Windows and that may make the framework slightly slower. For a better performence, you may consider to use macOS, Linux or [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) instead. 
 
 Since the multithreading of `BLAS` performs not well, it is **strongly recommended** to set it as a single thread before training for a better performence. 
 ```julia
