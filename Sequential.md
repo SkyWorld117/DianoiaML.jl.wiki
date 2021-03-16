@@ -15,7 +15,7 @@ Sequential()
 
 `layer`: a type of layer
 
-`args`: parameters of layers to initialize
+`args`: parameters of the layer for initialization
 
 ---
 If the model is used for prediction but not training, it requires to be initialized with an extra function before activated. 
