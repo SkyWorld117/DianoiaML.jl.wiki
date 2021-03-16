@@ -8,4 +8,4 @@ Dense(;input_size::Int64, layer_size::Int64, activation_function::Module, random
 
 `activation_function`: a chosen activation function
 
-`randomization`: generate the filters with Glorot Uniform or set as zeros
+`randomization`: generate the weights and biases with Glorot Uniform or set as zeros
