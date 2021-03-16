@@ -1,5 +1,7 @@
 ## Introduction
 
+[Home](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki)
+
 [Installation](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Installation)
 
 [Getting started](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Getting-started)
