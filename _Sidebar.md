@@ -20,15 +20,15 @@
 
 [UpSampling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/UpSampling2D)
 
-## [Optimizers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Optimizers)
+## Optimizers
 
-[SGD]()
+[SGD](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/SGD)
 
-[Minibatch_GD]()
+[Minibatch_GD](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Minibatch_GD)
 
-[Adam]()
+[Adam](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Adam)
 
-[AdaBelief]()
+[AdaBelief](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/AdaBelief)
 
 ## Others
 
