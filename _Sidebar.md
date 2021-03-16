@@ -1,17 +1,17 @@
 [Introduction](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Introduction)
 
-[User Guide of Sequential](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Sequential)
+[Sequential](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Sequential)
 
-[User Guide of GAN](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-GAN)
+[GAN](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/GAN)
 
-[User Guide of Layers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Layers)
+[Layers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Layers)
 
-[User Guide of Activation Functions](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Activation-Functions)
+[Activation Functions](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Activation-Functions)
 
-[User Guide of Loss Functions](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Loss-Functions)
+[Loss Functions](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Loss-Functions)
 
-[User Guide of Monitors](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Monitors)
+[Monitors](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Monitors)
 
-[User Guide of Optimizers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Optimizers)
+[Optimizers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Optimizers)
 
-[User Guide of Tools](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/User-Guide-of-Tools)
+[Tools](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Tools)
