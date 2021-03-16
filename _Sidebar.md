@@ -1,8 +1,8 @@
-## [Introduction](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Introduction)
+## Introduction
 
-Installation
+[Installation](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Installation)
 
-Getting started
+[Getting started](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Getting-started)
 
 ## Models
 
