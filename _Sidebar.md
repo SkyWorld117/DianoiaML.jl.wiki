@@ -10,25 +10,25 @@
 
 [GAN](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/GAN)
 
-## [Layers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Layers)
+## Layers
 
-Dense
+[Dense](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Dense)
 
-Conv2D
+[Conv2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Conv2D)
 
-MaxPooling2D
+[MaxPooling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/MaxPooling2D)
 
-UpSampling2D
+[UpSampling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/UpSampling2D)
 
 ## [Optimizers](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Optimizers)
 
-SGD
+[SGD]()
 
-Minibatch_GD
+[Minibatch_GD]()
 
-Adam
+[Adam]()
 
-AdaBelief
+[AdaBelief]()
 
 ## Others
 
