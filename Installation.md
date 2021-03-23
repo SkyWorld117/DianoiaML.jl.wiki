@@ -8,4 +8,4 @@ You can also press `]` in REPL to activate `Pkg` directly and install the packag
 add YisyAIFramework
 ```
 
-This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization.jl](https://github.com/chriselrod/LoopVectorization.jl), please make sure that these two packages are installed properly. 
+This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl) and [LoopVectorization.jl](https://github.com/JuliaSIMD/LoopVectorization.jl), please make sure that these two packages are installed properly. 
