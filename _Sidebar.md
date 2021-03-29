@@ -32,6 +32,8 @@
 
 [AdaBelief](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/AdaBelief)
 
+[GA](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/GA)
+
 ## Others
 
 [Activation Functions](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Activation-Functions)
