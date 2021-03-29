@@ -13,7 +13,7 @@ GA.fit(;models::Array, input_data::Array{Float32}, output_data::Array{Float32}, 
 
 `monitor`: a monitor
 
-`α`: learning rate, default `0.01`
+`α`: mutation rate, default `0.01`
 
 `gene_pool`: the number of models
 
