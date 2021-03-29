@@ -3,7 +3,7 @@
 ```julia
 GA.fit(;models::Array, input_data::Array{Float32}, output_data::Array{Float32}, loss_function::Any, monitor::Any, α::Float64=0.01, gene_pool::Int64, num_copy::Int64, epochs::Int64=20, batch::Real=32, mini_batch::Int64=5)
 ```
-`models`: an Array of models
+`models`: an array of models
 
 `input_data`: a 2-dimensional input data in a shape of `(,batch_size)`
 
