@@ -14,6 +14,8 @@
 
 ## Layers
 
+[Flatten](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Flatten)
+
 [Dense](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Dense)
 
 [Conv2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Conv2D)
