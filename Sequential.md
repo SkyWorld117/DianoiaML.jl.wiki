@@ -7,7 +7,7 @@ To create a new sequential model, a variable has to be initialized:
 Sequential()
 ```
 ---
-`Squential` uses its property `add_layer` to add layer. It autofills the proper size of input data (like `input_size`, `input2D_size` and `input_filter`) automatically. However, you can still override them just by giving in the key arguments. 
+`Squential` uses its property `add_layer` to add layer. It autofills the proper size of input data (`input_shape`) automatically. However, you can still override them just by giving in the key arguments. 
 ```julia
 (model::Sequential, layer::Any; args...)
 ```
