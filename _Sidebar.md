@@ -16,6 +16,8 @@
 
 [Flatten](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Flatten)
 
+[Constructive](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Constructive)
+
 [Dense](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Dense)
 
 [Conv2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Conv2D)
