@@ -6,7 +6,7 @@ It is recommended to execute the whole program with multithreading via `julia -t
 
 The code below shows bascially how everything works like. 
 ```julia
-using MLDatasets, Dianoia
+using MLDatasets, DianoiaML
 
 train_x, train_y = MNIST.traindata()
 test_x, test_y = MNIST.testdata()
