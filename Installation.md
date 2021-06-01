@@ -7,5 +7,3 @@ You can also press `]` in REPL to activate `Pkg` directly and install the packag
 ```julia
 add DianoiaML
 ```
-
-This package is dependent on [HDF5.jl](https://github.com/JuliaIO/HDF5.jl), [LoopVectorization.jl](https://github.com/JuliaSIMD/LoopVectorization.jl) and [CheapThreads.jl](https://github.com/JuliaSIMD/CheapThreads.jl), please make sure that these packages are installed properly. 
