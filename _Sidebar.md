@@ -26,6 +26,8 @@
 
 [UpSampling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/UpSampling2D)
 
+[Dropout](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Dropout)
+
 ## Optimizers
 
 [SGD](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/SGD)
