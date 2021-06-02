@@ -22,6 +22,8 @@
 
 [Conv2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Conv2D)
 
+[TConv2D](https://github.com/SkyWorld117/DianoiaML.jl/wiki/TConv2D)
+
 [MaxPooling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/MaxPooling2D)
 
 [UpSampling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/UpSampling2D)
