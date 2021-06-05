@@ -7,5 +7,5 @@ YisyAIFramework.jl is an AI Framework which helps us to create a artificial neur
 - [x] FCNN
 - [x] CNN
 - [x] GAN
-- [ ] ResNet
+- [x] ResNet
 - [ ] CUDA Support
