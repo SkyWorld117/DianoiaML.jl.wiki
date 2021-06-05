@@ -10,6 +10,8 @@
 
 [Sequential](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/Sequential)
 
+[ResNet](https://github.com/SkyWorld117/DianoiaML.jl/wiki/ResNet)
+
 [GAN](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/GAN)
 
 ## Layers
@@ -29,6 +31,8 @@
 [UpSampling2D](https://github.com/SkyWorld117/YisyAIFramework.jl/wiki/UpSampling2D)
 
 [Dropout](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Dropout)
+
+[Residual](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Residual)
 
 ## Optimizers
 
