@@ -1,7 +1,7 @@
 ## Foreword
 Welcome to DianoiaML Wiki!
 
-DianoiaML.jl is an AI Framework which helps us to create a artificial neural network in a few rows of code just like Keras. Since I am new to machine learning and Julia, this is actually a project that helps me understand the structure of other AI Frameworks like TensorFlow or Keras, and I cannot even guarantee correct mathmatical formulars or syntax, so any trouble-shootings or advice are appreciated.
+DianoiaML.jl is an AI Framework which helps us to create a artificial neural network in a few rows of code just like Keras. If you run into any troubles with this framework, please feel free to start an issue or a discussion. 
 
 ## To-Do List
 - [x] FCNN
