@@ -2,7 +2,7 @@
 - [Installation](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Installation)
 - [Getting started](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Getting-started)
 - [Training and checkpoints](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Training)
-- [Precision](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Precision)
+- [Precision](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Precision) · [GPU training](https://github.com/SkyWorld117/DianoiaML.jl/wiki/GPU)
 - [Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential) · [ResNet](https://github.com/SkyWorld117/DianoiaML.jl/wiki/ResNet) · [GAN](https://github.com/SkyWorld117/DianoiaML.jl/wiki/GAN)
 - [Graphs](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Graphs) · [Transformers](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Transformers)
 - [MNIST example](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST)

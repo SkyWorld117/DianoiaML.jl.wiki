@@ -8,6 +8,9 @@ Float16 and BFloat16 use Float32 for matrix and convolution accumulation,
 parameter gradients, and optimizer moments. Set BigFloat bit precision
 around initialization and training.
 
+GPU training requires a device-supported fixed-width dtype. Use the CPU for
+`BigFloat`. [GPU training](https://github.com/SkyWorld117/DianoiaML.jl/wiki/GPU)
+
 ```julia
 using DianoiaML
 

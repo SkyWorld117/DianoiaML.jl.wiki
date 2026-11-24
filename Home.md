@@ -1,4 +1,4 @@
-DianoiaML builds and trains neural networks on the CPU with Julia 1.13 or newer.
+DianoiaML builds and trains neural networks on CPUs and GPUs with Julia 1.13 or newer.
 
 - Start with [installation](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Installation) and the [first model](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Getting-started).
 - See [training and checkpoints](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Training) and [floating-point precision](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Precision).
