@@ -1,15 +1,12 @@
-`ResNet` builds a stack with the same layer builder as
-[Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential). Wrap a shape-preserving stack in
-`Residual(branch)` to add its output to its input.
+Use `Residual(branch)` for a shape-preserving skip connection. The branch
+can be a single layer, a sequential stack, or a graph with one tensor input
+and output.
 
 ```julia
 using DianoiaML
 
-branch = ResNet()
-add_layer!(branch, Dense; input_shape=(4,), layer_size=8, activation_function=ReLU)
-add_layer!(branch, Dense; layer_size=4, activation_function=None)
+branch = Sequential(Dense(4, 8; activation=ReLU()), Dense(8, 4))
 model = Sequential(Residual(branch))
 ```
 
-A residual branch may also be a Sequential stack. Build a fresh branch for
-each residual block. The [MNIST example](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST) includes a residual variant.
+The [MNIST example](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST) includes a residual variant.

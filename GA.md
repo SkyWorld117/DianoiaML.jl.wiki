@@ -1,6 +1,4 @@
-`GA.fit` takes `models`, `input_data`, `output_data`, `monitor`, and
-`num_copy`. Supply distinct model instances. `num_copy` selects the number
-of candidates to carry over and `α` sets the mutation probability.
-
-Defaults are `α=0.01`, `epochs=20`, and `batch=32`. `mini_batch` can
-override `batch`.
+Use `fit_population!(models, batches; monitor, keep, mutation=0.01, epochs=1)`
+to select and recombine a population. Candidates must own distinct
+parameter arrays with matching shapes and ties. The monitor scores a batch,
+with lower scores preferred. `keep` is the number of candidates retained.

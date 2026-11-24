@@ -1,10 +1,8 @@
-`Conv2D` applies a 2D convolution with bias to
-`width × height × channels × examples` tensors.
+`Conv2D` takes channel dimensions. Inputs use
+`width × height × channels × examples`.
 
 ```julia
-Conv2D(; input_shape=(28, 28, 1), filter=32, kernel_size=(3, 3),
-       padding=0, strides=(1, 1), activation_function=ReLU)
+Conv2D(1, 32; kernel_size=(3, 3), padding=0, stride=(1, 1), activation=ReLU())
 ```
 
-`filter` sets the number of output channels. Optional `randomization=false`
-starts filters at zero. Pass `precision` to choose the dtype.
+Set `precision` to choose the dtype and `randomization=false` for zero filters.

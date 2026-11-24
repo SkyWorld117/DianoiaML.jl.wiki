@@ -1,24 +1,20 @@
-Build the generator before the discriminator. The noise function returns one
-sample per call. Training creates real and fake targets internally. Use a
-single sigmoid output or two discriminator outputs ordered fake, real.
-The array-based trainer takes an output array with the same number of examples.
+Compose an ordinary generator and discriminator with `GAN`. The GAN state
+gives each model its own optimizer. Training uses real batches and constructs
+real and fake targets internally. The default loss expects one discriminator
+logit. For two outputs ordered fake and real, use `loss=CrossEntropyWithLogits()`.
 
 ```julia
 using DianoiaML
 
-noise() = randn(Float32, 2)
-model = GAN(noise)
-model.add_Glayer(model, Dense; input_shape=(2,), layer_size=4, activation_function=None)
-model.add_Dlayer(model, Dense; layer_size=1, activation_function=Sigmoid)
-
+model = GAN(Sequential(Dense(2, 4)), Sequential(Dense(4, 1)))
+noise(rng, count) = randn(rng, Float32, 2, count)
+state = GANState(model; noise, generator_optimizer=Adam(), discriminator_optimizer=Adam())
 real_samples = randn(Float32, 4, 32)
-SGD.fit(; model, input_data=real_samples, output_data=zeros(Float32, 1, 32),
-        loss_function=Binary_Cross_Entropy_Loss, monitor=Absolute, epochs=1, batch=8)
+fit!(state, batches(real_samples; batch_size=8))
 
-initialize!(model, 8)
-generated = model.activate_Generator(model)
+generated = generate(model, randn(Float32, 2, 8))
 ```
 
-Save with `save_GAN(model, path)` and reload with `load_GAN(path, noise)`.
-For [MNIST images](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST),
+Use `save_checkpoint` and `load_checkpoint!` to resume both optimizers and the
+noise stream. For [MNIST images](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST),
 flatten each image and set the generator output size to 784.

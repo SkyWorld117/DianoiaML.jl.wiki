@@ -1,6 +1,6 @@
-Pass an activation module as `activation_function`. Available modules are
-`None`, `ReLU`, `Sigmoid`, `Softmax`, `tanH`, and `GELU`.
+Use `Identity()`, `ReLU()`, `Sigmoid()`, `Softmax()`, `Tanh()`, or `GELU()`
+as standalone layers or through the `activation` keyword on Dense and
+convolution layers. Softmax normalizes the first axis. GELU uses the tanh
+approximation.
 
-`Softmax` normalizes along the first axis and uses a fused gradient with
-`Categorical_Cross_Entropy_Loss`. `Sigmoid` uses a fused gradient with
-`Binary_Cross_Entropy_Loss`. `GELU` uses the tanh approximation.
+For classification from raw scores, choose [a loss from logits](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Loss-Functions).

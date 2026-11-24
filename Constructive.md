@@ -1,2 +1,2 @@
-`Constructive(; input_shape, shape, precision=Float32)` reshapes each
-example to `shape`. The feature count must be the same for both shapes.
+Use `Reshape((height, width, channels))` to reshape the feature axes of
+each example. The total feature count must stay the same.

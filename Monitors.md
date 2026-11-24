@@ -1,4 +1,4 @@
-Pass `monitor=Absolute` to sum absolute errors or `monitor=Classification`
-to count incorrect predictions before averaging over an epoch. Classification
-uses the largest score on the first axis, or a threshold of 0.5 when there
-is one score per prediction.
+Pass `monitor=Absolute()` to sum absolute errors or
+`monitor=Classification()` to count wrong predictions before epoch averaging.
+Classification uses the largest score along the first axis. Single-output
+classification uses threshold 0.5 by default. Set `threshold=0` for logits.
