@@ -1,7 +1,8 @@
 ## Fit a model
 
-Pair a model with `SGD()`, `Adam()`, or `AdaBelief()` in a `TrainingState`.
-Each optimizer accepts `lr`. Reuse the state across fits to keep optimizer moments.
+Pair a model with `SGD()`, `Adam()`, `AdamW()`, `RMSProp()`, or `AdaBelief()`
+in a `TrainingState`. Each optimizer accepts `lr`. Reuse the state across fits
+to keep optimizer moments. See the [optimizer reference](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Reference).
 
 ```julia
 using DianoiaML
