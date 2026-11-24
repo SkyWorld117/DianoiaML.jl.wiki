@@ -22,3 +22,9 @@ The kernels use KernelAbstractions and AcceleratedKernels. The GPU test suite
 uses CUDACore to access the local NVIDIA device. From a repository checkout,
 run `julia --project=.julia-env test/gpu.jl` after initializing the development
 environment and adding `CUDACore` and `KernelAbstractions` to it.
+
+## Precompilation
+
+With CUDACore 6.4 or newer, run `Pkg.precompile()` in the GPU environment with
+the device visible to Julia. The workload caches kernels for convolutional
+training in Float16, BFloat16, Float32, and Float64, plus a Float32 Transformer.
