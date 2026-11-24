@@ -1,18 +1,15 @@
-### Functionality
-`ResNet` is Residual Network and it is very similar to the `Sequential`. It can be added with multiple layers and loaded to a `Sequential` network. Its variable type is a mutable constructor. However, it cannot be used alone. Its initialization, activation and update will be executed inside a `Sequential` network. 
+`ResNet` builds a stack with the same layer builder as
+[Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential). Wrap a shape-preserving stack in
+`Residual(branch)` to add its output to its input.
 
-### Usage
-To create a new ResNet, a variable has to be initialized: 
 ```julia
-ResNet()
-```
----
-`ResNet` uses its property `add_layer` to add layer. It autofills the proper size of input data (`input_shape`) automatically. However, you can still override them just by giving in the key arguments. 
-```julia
-(model::ResNet, layer::Any; args...)
-```
-`model`: self reference
+using DianoiaML
 
-`layer`: a type of layer
+branch = ResNet()
+add_layer!(branch, Dense; input_shape=(4,), layer_size=8, activation_function=ReLU)
+add_layer!(branch, Dense; layer_size=4, activation_function=None)
+model = Sequential(Residual(branch))
+```
 
-`args`: parameters of the layer for initialization
+A residual branch may also be a Sequential stack. Build a fresh branch for
+each residual block. The [MNIST example](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST) includes a residual variant.

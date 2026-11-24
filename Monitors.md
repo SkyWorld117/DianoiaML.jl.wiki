@@ -1,8 +1,4 @@
-### Functionality
-The monitors are designed to display the total loss in a whole epoch of training process. The current framework supports `Absolute` and `Classification`. 
-
-### Absolute
-`Absolute` calculates all the loss between output data and the dataset. 
-
-### Classification
-`Classification` counts the number of wrong classifications. 
+Pass `monitor=Absolute` to sum absolute errors or `monitor=Classification`
+to count incorrect predictions before averaging over an epoch. Classification
+uses the largest score on the first axis, or a threshold of 0.5 when there
+is one score per prediction.

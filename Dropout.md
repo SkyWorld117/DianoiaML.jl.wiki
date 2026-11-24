@@ -1,9 +1,4 @@
-A dropout layer ignores some of the data to prevent overfitting. 
-
-```julia
-Dropout(;input_shape::Tuple, rate::Float64)
-```
-
-`input_shape`: a tuple of input data shape, can be set automatically, unless it is the first layer in the network
-
-`rate`: dropout rate
+`Dropout(; input_shape, rate, precision=Float32)` drops a fraction of
+activations during training and scales the survivors. Set `0 ≤ rate < 1`.
+Model inference disables dropout. Set `seed` on
+[TrainingState](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Training#training-state) for a reproducible stream.

@@ -1,9 +1,3 @@
-`Residual`, a layer that allows to load a `ResNet`. 
-
-```julia
-Residual(;input_shape::Tuple, resnet::Any)
-```
-
-`input_shape`: a tuple of input data shape, can be set automatically, unless it is the first layer in the network
-
-`resnet`: the target `ResNet`. 
+`Residual(branch)` adds a [Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential) or
+[ResNet](https://github.com/SkyWorld117/DianoiaML.jl/wiki/ResNet) branch output to its input. The branch must preserve
+the input shape. Use a fresh branch for each residual layer.

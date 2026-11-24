@@ -1,8 +1,6 @@
-### Functionality
-The activation functions change the features of output data from each layer. The current framework supports `None`, `ReLU`, `Sigmoid`, `Softmax` and `tanH`. They are modules in Julia. 
+Pass an activation module as `activation_function`. Available modules are
+`None`, `ReLU`, `Sigmoid`, `Softmax`, `tanH`, and `GELU`.
 
-### tanH
-In order to avoid using the same name of Julia built-in function `tanh`, the name is slightly changed to `tanH`. 
-
-### Softmax
-To avoid the numerical instability, please use `Softmax_CEL` if you want to use `Softmax` with the loss function `Cross_Entropy_Loss`. 
+`Softmax` normalizes along the first axis and uses a fused gradient with
+`Categorical_Cross_Entropy_Loss`. `Sigmoid` uses a fused gradient with
+`Binary_Cross_Entropy_Loss`. `GELU` uses the tanh approximation.

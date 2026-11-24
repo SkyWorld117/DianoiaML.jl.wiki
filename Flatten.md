@@ -1,5 +1,2 @@
-`Flatten`, a flatten-layer. 
-```julia
-Flatten(;input_shape::Tuple)
-```
-`input_shape`: a tuple of input data shape, can be set automatically, unless it is the first layer in the network
+`Flatten(; input_shape, precision=Float32)` collapses an example's feature
+axes into a vector and keeps the example axis.

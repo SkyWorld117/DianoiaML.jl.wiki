@@ -1,52 +1,21 @@
-### Functionality
-`Sequential` is a type of networks and it is very similar to the `Sequential` in Keras. It can be added with multiple layers and trained with an optimizer. Its variable type is a mutable constructor. 
-
-### Usage
-To create a new sequential model, a variable has to be initialized: 
-```julia
-Sequential()
-```
----
-`Squential` uses its property `add_layer` to add layer. It autofills the proper size of input data (`input_shape`) automatically. However, you can still override them just by giving in the key arguments. 
-```julia
-(model::Sequential, layer::Any; args...)
-```
-`model`: self reference
-
-`layer`: a type of layer
-
-`args`: parameters of the layer for initialization
-
----
-If the model is used for prediction but not training, it requires to be initialized with an extra function before activated. 
-```julia
-Sequential.initialize(model::Sequential, mini_batch::Int64)
-```
-`model`: self reference
-
-`mini_batch`: the batch size of input data 
+Use `Sequential(layers...)` with configured layers, or build a stack with
+`add_layer!`. The first layer needs `input_shape`. Later layers can infer their
+shape when built through the stack.
 
 ```julia
-Sequential.activate(model::Sequential, data::Array{Float32})
+using DianoiaML
+
+model = Sequential()
+add_layer!(model, Dense; input_shape=(4,), layer_size=8, activation_function=ReLU)
+add_layer!(model, Dense; layer_size=2, activation_function=Softmax)
+
+inputs = rand(Float32, 4, 3)
+initialize!(model, size(inputs, 2))
+predictions = activate!(model, inputs)
 ```
-`model`: self reference
 
-`data`: input data
-
-`return`: output data
-
----
-`Sequential` model can be saved and loaded by using the tools `save_Sequential` and `load_Sequential`. 
-```julia
-save_Sequential(model::Sequential, path::String)
-```
-`model`: target sequential model
-
-`path`: path
-
-```julia
-load_Sequential(path::String)
-```
-`path`: path of the target model
-
-`return`: target model
+Nest configured Sequential or [ResNet](https://github.com/SkyWorld117/DianoiaML.jl/wiki/ResNet) blocks as layers. Create
+a fresh instance at each position because layers store forward buffers for
+backpropagation. `save_Sequential(model, path)` and `load_Sequential(path)`
+store the architecture and parameters. Use [checkpoints](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Training#checkpoints)
+for training state or graph models.

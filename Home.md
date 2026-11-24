@@ -1,11 +1,7 @@
-## Foreword
-Welcome to DianoiaML Wiki!
+DianoiaML builds and trains neural networks on the CPU with Julia 1.13 or newer.
 
-DianoiaML.jl is an AI Framework which helps us to create a artificial neural network in a few rows of code just like Keras. If you run into any troubles with this framework, please feel free to start an issue or a discussion. 
-
-## To-Do List
-- [x] FCNN
-- [x] CNN
-- [x] GAN
-- [x] ResNet
-- [ ] CUDA Support
+- Start with [installation](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Installation) and the [first model](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Getting-started).
+- See [training and checkpoints](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Training) and [floating-point precision](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Precision).
+- Build models with [Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential), [residual blocks](https://github.com/SkyWorld117/DianoiaML.jl/wiki/ResNet), [graphs](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Graphs), or [Transformers](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Transformers).
+- Try [MNIST classification](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST) or a small [GAN](https://github.com/SkyWorld117/DianoiaML.jl/wiki/GAN).
+- Find layer signatures and training options in the [API reference](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Reference).

@@ -1,14 +1,7 @@
-### One Hot
-`oneHot` encodes the dataset to fit the design of the sequential network. 
-```julia
-oneHot(input::Array{Int64}, depth::Int64, dict::Dict; on_value::Float32=1.0f0, off_value::Float32=0.0f0)
-```
-`input`: the number to be encoded
+`oneHot(labels, depth, index; on_value=1, off_value=0, precision=Float32)`
+encodes integer labels. The `index` dictionary maps labels to 1-based rows.
+The result has shape `depth × examples`.
 
-`depth`: the total number of all possible outputs
-
-`dict`: a dictionary that describes which index `input` should be. 
-
-`on_value`: the value for activated sign, default `1.0f0`
-
-`off_value`: the value for deactivated sign, default `0.0f0`
+See [training checkpoints](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Training#checkpoints) for `state_dict`,
+`load_state!`, `save_checkpoint`, and `load_checkpoint!`. See
+[Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential) and [GAN](https://github.com/SkyWorld117/DianoiaML.jl/wiki/GAN) for architecture files.
