@@ -6,4 +6,5 @@
 - [Sequential](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Sequential) · [ResNet](https://github.com/SkyWorld117/DianoiaML.jl/wiki/ResNet) · [GAN](https://github.com/SkyWorld117/DianoiaML.jl/wiki/GAN)
 - [Graphs](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Graphs) · [Transformers](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Transformers)
 - [MNIST example](https://github.com/SkyWorld117/DianoiaML.jl/wiki/MNIST)
+- [Built-in models](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Built-in-models)
 - [API reference](https://github.com/SkyWorld117/DianoiaML.jl/wiki/Reference)
