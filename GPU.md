@@ -32,3 +32,11 @@ Use `cuda`, `amd`, `oneapi`, or `metal` and omit `--smoke` for the full suite.
 For CUDA precompilation, run `Pkg.precompile()` with the GPU visible.
 CUDACore 6.4+ caches kernels for convolutional training in Float16, BFloat16,
 Float32, and Float64, plus a Float32 Transformer.
+
+[`prepare`](Training#repeated-batches) reuses workspaces on every backend.
+CUDACore 6.5+ and AMDGPU can also replay fixed-shape GPU commands after warmup.
+oneAPI and Metal submit kernels through their usual runtime queues. Training
+replay records forward and backward passes. Optimizer updates and clipping
+still run every step. Active dropout and indexed loss or embedding validation
+use ordinary launches. Pass `replay=false` to keep workspace reuse without
+native replay.

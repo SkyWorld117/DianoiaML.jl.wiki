@@ -34,6 +34,21 @@ Repeated backward passes accumulate gradients weighted by example count.
 Use `accumulate` in `fit!` to set the number of batches per update.
 `set_group!(state, layer; lr=0.001, trainable=false)` changes group settings.
 
+## Repeated batches
+
+```julia
+inference = prepare(model, inputs)
+predictions = predict(inference, inputs)
+
+training = prepare(state, inputs, targets; loss=MeanSquaredError())
+fit!(training, batches(inputs, targets; batch_size=2))
+```
+
+Prepared inference reuses its output buffers. Copy a prediction to retain it
+across calls. Training plans reuse the state's workspace and also accept
+`step!(training, inputs, targets)`. Batches with other shapes or dtypes still
+work through the ordinary execution path.
+
 ## Checkpoints
 
 `state_dict(model)` snapshots named parameters and persistent buffers.
