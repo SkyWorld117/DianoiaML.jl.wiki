@@ -34,9 +34,16 @@ CUDACore 6.4+ caches kernels for convolutional training in Float16, BFloat16,
 Float32, and Float64, plus a Float32 Transformer.
 
 [`prepare`](Training#repeated-batches) reuses workspaces on every backend.
-CUDACore 6.5+ and AMDGPU can also replay fixed-shape GPU commands after warmup.
-oneAPI and Metal submit kernels through their usual runtime queues. Training
-replay records forward and backward passes. Optimizer updates and clipping
-still run every step. Active dropout and indexed loss or embedding validation
-use ordinary launches. Pass `replay=false` to keep workspace reuse without
-native replay.
+CUDACore 6.5+ and AMDGPU can replay fixed-shape GPU commands after warmup.
+oneAPI.jl 2.10 also uses native Level Zero graphs when the driver and loader
+provide the Record and Replay Graph extension. Metal.jl 1.12.1 uses indirect
+compute command buffers on supported devices. The Intel and Metal adapters
+cover Float32 Dense layers and nested Sequential models of those layers.
+Training replay there supports mean squared and quadratic loss and up to 512
+columns per Dense layer.
+
+Optimizer updates and clipping run each step. Active dropout, indexed
+validation, and workloads outside a backend's capture support use ordinary
+launches. Pass `replay=false` to keep workspace reuse without native replay.
+To test that native replay actually engages, run
+`julia --project=.julia-env test/gpu.jl oneapi --replay` or use `metal`.
